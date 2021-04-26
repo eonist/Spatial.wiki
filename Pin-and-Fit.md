@@ -1,3 +1,5 @@
+Idea for class names
+
 ```swift
 pinAndFit(to:,fitTo). 
 pin(to:)
